@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+# OS
+.DS_Store
+Thumbs.db
+# Environment
+.env
+.env.local
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+# Data
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+# Models
+ml_training/trained_models/*.h5
+Page 6 of 78
+lalitakala.ai
+ml_training/trained_models/*.pkl
+!ml_training/trained_models/.gitkeep
+# Temporary files
+*.log
+tmp/
+temp/
